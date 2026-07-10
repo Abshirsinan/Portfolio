@@ -1,0 +1,85 @@
+#a {
+    display: flex;
+    background-color: lightcyan;
+    color: black;
+    height: 50px;
+    width: 100%;
+    align-items: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 30px;
+    position: sticky;
+    top: 0px;
+    z-index: 100;
+  
+}
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #161B22;
+    color: white;
+}
+
+.portfolio {
+    margin: 20px;
+}
+
+.b {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    justify-content: flex-end;
+    width: 100%;
+    margin: 20px;
+    cursor: pointer;
+}
+
+.c {
+    margin: 20px;
+}
+
+.ME {
+    background-color: white;
+    position: absolute;
+    top: 70px;
+    right: 70px;
+    width: 230px;
+    height: 230px;
+    border: 5px double black;
+}
+
+.tasks {
+    width: 500px;
+    height: 250px;
+    position: relative;
+    left: 650px;
+    bottom: 150px;
+    border: 4px solid black;
+}
+
+.form {
+    background-color: darkslategray;
+    width: 300px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+button {
+    background-color: black;
+    color: white;
+    width: 300px;
+    margin: 0 auto;
+}
+
+.b a{
+    color: #4b0082;
+    padding: 8px 14px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.b a:hover{
+    background-color: blue;
+    color: whitesmoke;
+}
