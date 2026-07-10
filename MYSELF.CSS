@@ -83,80 +83,75 @@ button {
     background-color: blue;
     color: whitesmoke;
 }
-@media (max-width: 768px) {
+@media (max-width: 900px) {
 
-    #a{
+    #a {
         flex-direction: column;
-        align-items: center;
+        height: auto;
         text-align: center;
     }
 
-    .b{
-        flex-direction: column;
-        gap: 15px;
-        margin-top: 15px;
+    .b {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+        margin: 15px 0;
     }
 
     #home,
     #about,
     #skills,
     #projects,
-    #contacts{
-        padding: 20px;
+    #contacts {
         text-align: center;
     }
 
-    .ME,
-    .tasks{
-        width: 250px;
-        height: auto;
-        margin-top: 20px;
+    #home h1 {
+        font-size: 50px;
     }
 
-    .form{
-        width: 90%;
-        margin: auto;
-    }
-
-    .form input{
-        width: 100%;
-    }
-}
-
-/* Mobile */
-@media (max-width: 480px){
-
-    h1{
+    #home h2 {
         font-size: 28px;
     }
 
-    h2{
-        font-size: 20px;
+    .ME {
+        position: static;
+        display: block;
+        width: 280px;
+        height: auto;
+        margin: 30px auto;
     }
 
-    h3{
-        font-size: 18px;
+    .tasks {
+        position: static;
+        display: block;
+        width: 90%;
+        max-width: 500px;
+        height: auto;
+        margin: 30px auto;
     }
 
-    b{
-        font-size: 14px;
-        line-height: 1.6;
+    .form {
+        width: 90%;
+        max-width: 400px;
+        margin: auto;
     }
 
-    .ME,
-    .tasks{
-        width: 200px;
+    .form input,
+    button {
+        width: 90%;
     }
 
-    .portfolio h1{
-        font-size: 26px;
+    b {
+        font-size: 15px;
+        line-height: 1.7;
     }
 
-    .b a{
+    .portfolio h1 {
+        font-size: 30px;
+    }
+
+    .b a {
         font-size: 16px;
-    }
-
-    button{
-        width: 100%;
     }
 }
