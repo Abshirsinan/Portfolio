@@ -4,6 +4,16 @@
 <head>
     <title>I'M</title>
     <link rel="stylesheet" href="MYSELF.CSS">
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "b6s0HSVvATNqVnymz",
+      });
+   })();
+</script>
 </head>
 
 <body>
@@ -52,23 +62,23 @@
         <div id="contacts">
             <form class="form">
                 <h1>Contact mɘ!</h1>
-                <label for=""><b>Username : </b></label>
-                <input type="text" placeholder="Enter you'r name" id="fname" required>
+                <label><b>Username : </b></label>
+                <input type="text" placeholder="Enter you'r name" id="name" required>
                 <br><br>
                 <label for="fname"><b>E-mail : </b></label>
-                <input id="fname" type="email" placeholder="Enter you'r G-mail" required>
+                <input id="email" type="email" placeholder="Enter you'r G-mail" required>
                 <br><br>
                 <label for="fname"><b>Message : </b></label>
-                <input id="fname" type="text" placeholder="Text here..">
+                <input id="message" type="text" placeholder="Text here..">
                 <br><br>
-                <button>SEND ➲</button>
+                <button onclick="sendEmail()">SEND ➲</button>
             </form>
         </div>
     </div>
 
 
     </div>
-
+  <script src="myself.js"></script>
 </body>
 
 </html>

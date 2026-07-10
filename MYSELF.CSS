@@ -83,3 +83,80 @@ button {
     background-color: blue;
     color: whitesmoke;
 }
+@media (max-width: 768px) {
+
+    #a{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .b{
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    #home,
+    #about,
+    #skills,
+    #projects,
+    #contacts{
+        padding: 20px;
+        text-align: center;
+    }
+
+    .ME,
+    .tasks{
+        width: 250px;
+        height: auto;
+        margin-top: 20px;
+    }
+
+    .form{
+        width: 90%;
+        margin: auto;
+    }
+
+    .form input{
+        width: 100%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px){
+
+    h1{
+        font-size: 28px;
+    }
+
+    h2{
+        font-size: 20px;
+    }
+
+    h3{
+        font-size: 18px;
+    }
+
+    b{
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .ME,
+    .tasks{
+        width: 200px;
+    }
+
+    .portfolio h1{
+        font-size: 26px;
+    }
+
+    .b a{
+        font-size: 16px;
+    }
+
+    button{
+        width: 100%;
+    }
+}
